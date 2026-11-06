@@ -55,11 +55,12 @@ explicar o que faço e treinar outras pessoas do time.
 
 ## 📚 Ensino aberto e projetos públicos
 
-Ensino o que faço. Os cursos abaixo são gratuitos, com código aberto e uma tag Git por aula,
+Ensino o que faço, e o código fica aberto. Os cursos são gratuitos, com uma tag Git por aula,
 então dá para começar de qualquer ponto.
 
-| Material | Do que se trata |
+| Projeto ou material | Do que se trata |
 |---|---|
+| [**sqlguard-mcp**](https://github.com/MarcosProchnow/sqlguard-mcp) | Servidor MCP em Go, feito com Claude Code, que deixa o Claude consultar SQLite ou PostgreSQL sem poder alterar nada: guard de SQL, conexão somente leitura, limites e auditoria, com testes em PostgreSQL real e fuzzing. |
 | [**Agentes de IA com Python, do zero**](https://github.com/MarcosProchnow/curso-agentes-de-ia-com-python) | Agente escrito à mão, sem framework: loop, ferramentas, permissões, avaliação e MCP, aplicados a tarefas de TI. Roda sem chave de API. |
 | [**Automação de TI com Python**](https://github.com/MarcosProchnow/curso-automacao-ti-com-python) | Do script ao servidor: o projeto Sentinela cresce em 17 aulas (backup, varredura, inventário, alertas e CLI). |
 | [**xpemlflow**](https://github.com/MarcosProchnow/xpemlflow) e [**xpeclass**](https://github.com/MarcosProchnow/xpeclass) | Exemplos de MLOps: API que treina e serve um modelo: o xpeclass com Flask e testes, o xpemlflow com FastAPI, MLflow e CI. |
@@ -109,9 +110,9 @@ então dá para começar de qualquer ponto.
 
 - 🐍 **Python** aparece no meu trabalho acadêmico, em dados, ML e IA.
 
-- 🐹 **Go:** estudo em projetos pessoais, com foco em backend.
+- 🐹 **Go:** em estudo, com foco em backend, já aplicado em um projeto público, o [sqlguard-mcp](https://github.com/MarcosProchnow/sqlguard-mcp).
 
-- 🔗 Os repositórios aqui são projetos de estudo, materiais de aula e experimentos.
+- 🔗 Os repositórios aqui são projetos públicos, materiais de aula e experimentos.
 
 ---
 
